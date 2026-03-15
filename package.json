@@ -1,0 +1,56 @@
+{
+  "name": "claude-ai-theme",
+  "displayName": "Claude AI Theme",
+  "description": "A refined VS Code theme inspired by Claude AI's warm, sophisticated design system — featuring terracotta accents, warm beige backgrounds, and serif-inspired elegance in both light and dark variants.",
+  "version": "1.0.0",
+  "publisher": "ajibolagenius",
+  "author": {
+    "name": "AJIBOLA DON_GENIUS"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "claude",
+    "anthropic",
+    "warm",
+    "terracotta",
+    "light theme",
+    "dark theme",
+    "ai",
+    "minimal",
+    "elegant"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ajibolagenius/claude-ai-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Claude Light",
+        "uiTheme": "vs",
+        "path": "./themes/claude-light.json"
+      },
+      {
+        "label": "Claude Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/claude-dark.json"
+      },
+      {
+        "label": "Claude Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/claude-dusk.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#F5F5F0",
+    "theme": "light"
+  }
+}
